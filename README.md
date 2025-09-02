@@ -8,9 +8,10 @@ Profile README for Elhadi9
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1500&pause=500&color=F75C7E&center=true&vCenter=true&width=800&lines=Software+Engineer;Java;C%2FC%2B%2B+Programming;Spring+Framework;DPDK;NDPI;Python;Linux" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1500&pause=1200&color=3B82F6&center=true&vCenter=true&width=800&lines=Software+Engineer;Java;C%2FC%2B%2B+Programming;Spring+Framework;Data+Plane+Development+Kit+-+DPDK;Deep+Packet+Inspection+-+nDPI;Python+Programming;Linux+OS" alt="Typing SVG" />
   </a>
 </p>
+
 
 <p align="center">
   <a href="https://github.com/Elhadi9"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Elhadi9?label=Follow&style=for-the-badge"></a>
@@ -102,8 +103,6 @@ Profile README for Elhadi9
 <p align="center">
   <img src="https://github.com/Elhadi9/Elhadi9/blob/main/assets/matrix.gif" width="600" alt="Matrix rain animation" />
 </p>
-
----
 
 ## 📫 Reach Me
 
